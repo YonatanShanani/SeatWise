@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env.local
+*.db
+*.db-shm
+*.db-wal
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Playwright
+frontend/test-results/
+frontend/playwright-report/
+
+# Agent-generated screenshots (reference/ is committed; current/ is not)
+Screenshots/current/
+
+# Temp files
+.tmp/
+
+# Python build artifacts
+*.egg-info/
+
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
